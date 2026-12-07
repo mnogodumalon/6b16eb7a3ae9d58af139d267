@@ -1,0 +1,1 @@
+Kleine Fahrradwerkstatt im Stadtteil. Wir wollen intern Reparaturaufträge verwalten: Kunde (Name, Telefon, E-Mail), Fahrrad (Marke, Typ, Rahmennummer), Auftrag (Beschreibung des Problems, Annahmedatum, Status: angenommen, in Arbeit, fertig, abgeholt), Kostenvoranschlag und Endpreis. Wir möchten auf einen Blick sehen, welche Räder fertig sind und noch nicht abgeholt wurden.

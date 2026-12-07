@@ -1,0 +1,20 @@
+{
+  "KundenDialog.tsx": {
+    "kunde_vorname": "z. B. Anna",
+    "kunde_nachname": "z. B. Müller",
+    "email": "z. B. anna@beispiel.de"
+  },
+  "FahrraederDialog.tsx": {
+    "kunde": "Welcher Kunde?",
+    "marke": "z. B. Cube, Trek",
+    "typ": "z. B. Citybike, E-Bike",
+    "rahmennummer": "z. B. WTU123456"
+  },
+  "ReparaturauftraegeDialog.tsx": {
+    "fahrrad": "Welches Fahrrad?",
+    "problembeschreibung": "Was ist defekt?",
+    "annahmedatum": "Wann wurde es abgegeben?",
+    "kostenvoranschlag": "z. B. 80",
+    "endpreis": "z. B. 95"
+  }
+}

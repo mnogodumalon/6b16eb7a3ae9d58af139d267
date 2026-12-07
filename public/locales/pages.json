@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "en": {
+      "Abholbereit": "Ready for pickup",
+      "Abholung festhalten": "Record pickup",
+      "Auftrag annehmen": "Accept order",
+      "Auftrag erfassen": "Create order",
+      "Die Werkstatt ist leer — nimm den nächsten Auftrag an.": "The workshop is empty — accept the next order.",
+      "Fertig — wartet auf Abholung": "Done — awaiting pickup",
+      "Fertigmelden": "Mark as ready",
+      "In Arbeit": "In progress",
+      "In Arbeit setzen": "Set to in progress",
+      "In der Werkstatt": "In the workshop",
+      "Keine Telefonnummer": "No phone number",
+      "Keine fertigen Räder, die auf Abholung warten.": "No finished bikes waiting for pickup.",
+      "Keine offenen Aufträge.": "No open orders.",
+      "Neu angenommen": "Newly accepted",
+      "Noch keine Aufträge angenommen.": "No orders accepted yet.",
+      "Noch nichts abholbereit — {0} in der Werkstatt.": "Nothing ready for pickup yet — {0} in the workshop.",
+      "Offen zur Abholung": "Awaiting pickup",
+      "Preis offen": "Price open",
+      "Zuletzt angenommen": "Recently accepted",
+      "angenommen": "accepted",
+      "{0} können ihr Rad abholen — ruf kurz an.": "{0} can pick up their bike — give them a quick call."
+    }
+  },
+  "v": 1
+}
